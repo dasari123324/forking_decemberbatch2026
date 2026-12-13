@@ -1,0 +1,29 @@
+Devops 
+
+40 hours
+
+tools and topics
+
+git (git hub)
+
+https://github.com/
+https://git-scm.com/install/windows
+
+
+terraform
+https://developer.hashicorp.com/terraform/install
+
+Jenkins= no installation of software required 
+ansible= no installation of software required 
+
+docker
+
+https://app.docker.com/
+https://docs.docker.com/desktop/setup/install/windows-install/
+
+Kubernetes= no installation of software required 
+
+
+
+visual studio code
+https://code.visualstudio.com/download
